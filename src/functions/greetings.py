@@ -5,4 +5,6 @@
 
 def greet(name):
     print(f"Hello, {name}!")    
-    
+
+def greet_msg(name, msg):
+    print(f"Hello, {name}! {msg}")
