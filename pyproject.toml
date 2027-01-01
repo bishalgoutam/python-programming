@@ -2,9 +2,9 @@
 name = "python-programming"
 version = "0.1.0"
 description = "Comprehensive Python programming tutorials and scripts for learning fundamentals to advanced concepts"
-authors = ["Bishal Goutam <bishal@example.com>"]
+authors = ["Bishal Goutam"]
 readme = "README.md"
-packages = [{include = "scripts"}, {include = "notebooks"}]
+packages = [{include = "src"}, {include = "notebooks"}]
 
 [tool.poetry.dependencies]
 python = "^3.8"
@@ -35,3 +35,7 @@ python_version = "3.8"
 warn_return_any = true
 warn_unused_configs = true
 disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
