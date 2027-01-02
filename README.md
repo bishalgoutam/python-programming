@@ -6,10 +6,10 @@ Hi, This repository shows my python skills, from core features to data analysis 
 
 | Area | What's covered | Where to look |
 |---|---|---|
-| Python fundamentals | Data types, control flow, functions, lists, dictionaries, exceptions, file handling | [Notebook](notebooks/Fundamentals/Python-Programming-Fundamentals.ipynb) |
+| Python Fundamentals | Data types, control flow, functions, lists, dictionaries, exceptions, file handling | [Notebook](notebooks/Fundamentals/Python-Programming-Fundamentals.ipynb) |
 | NumPy | Arrays, indexing, reshaping, linear algebra, statistics | [Notebook](notebooks/numpy/python-numpy.ipynb) |
 | pandas | Data cleaning, grouping, merging, time series, sales analysis | [Notebook](notebooks/pandas/pandas.ipynb) |
-| Scripts | Operators, strings, type casting | [src](src) |
+| Python Fundamentais | Operators, strings, type casting | [src](src) |
 | Testing | pytest with output capture | [tests](tests) |
 
 ## Getting Started
