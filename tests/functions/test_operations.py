@@ -49,3 +49,21 @@ def test_bitwise_not():
     assert bitwise_not(5) == -6
     assert bitwise_not(0) == -1
     assert bitwise_not(-1) == 0
+
+# Tests for find_even_odd function
+def test_find_even_odd(capfd):
+    numbers = [3, 9, 1, 10, 5, 2, 8]
+    find_even_odd(numbers)
+    captured = capfd.readouterr()
+    expected_output = (
+        "3 is odd\n"
+        "9 is odd\n"
+        "1 is odd\n"
+        "10 is even\n"
+        "5 is odd\n"
+        "2 is even\n"
+        "8 is even\n"
+    )
+    assert captured.out == expected_output
+
+    

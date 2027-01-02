@@ -35,3 +35,11 @@ def bitwise_xor(a,b):
 # function to perform bitwise NOT
 def bitwise_not(a):
     return ~a   
+
+def find_even_odd(numbers):
+    for number in numbers:
+        divby_2 = number % 2
+        if divby_2 == 0:
+            print(f'{number} is even')
+        else:
+            print(f'{number} is odd')
